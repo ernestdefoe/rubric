@@ -31,12 +31,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Rubric\\": "src/"
-        }
+            "ErnestDefoe\\Rubric\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Rubric\\Tests\\": "tests/"
+            "ErnestDefoe\\Rubric\\Tests\\": "tests/"
         }
     },
     "extra": {

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Api\Controller;
+namespace ErnestDefoe\Rubric\Api\Controller;
 
-use Ernestdefoe\Rubric\Prefix;
-use Ernestdefoe\Rubric\PrefixRepository;
+use ErnestDefoe\Rubric\Prefix;
+use ErnestDefoe\Rubric\PrefixRepository;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Tests\integration\api;
+namespace ErnestDefoe\Rubric\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Rubric\Tests\integration\RubricTestCase;
+use ErnestDefoe\Rubric\Tests\integration\RubricTestCase;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use PHPUnit\Framework\Attributes\Test;

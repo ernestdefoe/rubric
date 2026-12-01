@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Listener;
+namespace ErnestDefoe\Rubric\Listener;
 
-use Ernestdefoe\Rubric\Prefix;
-use Ernestdefoe\Rubric\PrefixRepository;
+use ErnestDefoe\Rubric\Prefix;
+use ErnestDefoe\Rubric\PrefixRepository;
 use Flarum\Discussion\Discussion;
 use Flarum\Discussion\Event\Saving;
 use Flarum\Extension\ExtensionManager;

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Api\Controller;
+namespace ErnestDefoe\Rubric\Api\Controller;
 
-use Ernestdefoe\Rubric\Prefix;
+use ErnestDefoe\Rubric\Prefix;
 use Flarum\Discussion\Discussion;
 use Psr\Http\Message\ServerRequestInterface;
 

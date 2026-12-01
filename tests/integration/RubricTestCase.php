@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Tests\integration;
+namespace ErnestDefoe\Rubric\Tests\integration;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

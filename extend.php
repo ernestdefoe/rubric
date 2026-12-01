@@ -1,9 +1,9 @@
 <?php
 
-use Ernestdefoe\Rubric\Api\Controller;
-use Ernestdefoe\Rubric\Listener\ValidatePrefix;
-use Ernestdefoe\Rubric\PrefixRepository;
-use Ernestdefoe\Rubric\Search\PrefixFilter;
+use ErnestDefoe\Rubric\Api\Controller;
+use ErnestDefoe\Rubric\Listener\ValidatePrefix;
+use ErnestDefoe\Rubric\PrefixRepository;
+use ErnestDefoe\Rubric\Search\PrefixFilter;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Resource\ForumResource;
@@ -27,7 +27,7 @@ return [
     new Extend\Locales(__DIR__.'/locale'),
 
     (new Extend\ServiceProvider())
-        ->register(Ernestdefoe\Rubric\RubricServiceProvider::class),
+        ->register(ErnestDefoe\Rubric\RubricServiceProvider::class),
 
     /*
      * The whole prefix list rides along with the forum payload. It is a

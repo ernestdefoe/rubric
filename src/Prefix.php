@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Rubric;
+namespace ErnestDefoe\Rubric;
 
 use Flarum\Database\AbstractModel;
 

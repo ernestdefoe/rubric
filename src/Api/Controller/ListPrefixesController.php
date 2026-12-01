@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Api\Controller;
+namespace ErnestDefoe\Rubric\Api\Controller;
 
 use Psr\Http\Message\ServerRequestInterface;
 

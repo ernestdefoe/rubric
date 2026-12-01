@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Rubric\Tests\integration\api;
+namespace ErnestDefoe\Rubric\Tests\integration\api;
 
-use Ernestdefoe\Rubric\Tests\integration\RubricTestCase;
+use ErnestDefoe\Rubric\Tests\integration\RubricTestCase;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 
