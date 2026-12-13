@@ -52,11 +52,11 @@ Drag the handles to change the order they're offered in. A live preview shows th
 
 ```bash
 composer require ernestdefoe/rubric
-php flarum migrate
+php flarum extension:enable ernestdefoe-rubric
 php flarum cache:clear
 ```
 
-Then enable **Rubric** in the admin panel.
+Enabling runs its migrations; you can enable **Rubric** in the admin panel instead of with the command.
 
 ## Updating
 
